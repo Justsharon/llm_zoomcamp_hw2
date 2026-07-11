@@ -9,8 +9,12 @@ dependencies = [
     "minsearch>=0.1.1",
     "numpy>=2.4.6",
     "onnxruntime>=1.27.0",
+    "pydantic>=2.13.4",
+    "sentence-transformers>=0.2.5.1",
     "tokenizers>=0.23.1",
+    "torch>=2.13.0",
     "tqdm>=4.68.3",
+    "transformers>=2.3.0",
 ]
 
 [dependency-groups]
